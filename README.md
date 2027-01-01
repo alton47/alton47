@@ -17,8 +17,9 @@
 
 ---
 
-## 🚀 Current Projects
+## 🚀 Latest Projects
 
+- ䷑ **[Dreamshift](https://github.com/dreamshiftdev/dreamshift)** - Productivity, Reimagined
 - 📽️ **[Fern](https://www.watchfern.com/)** - Video Journalism, Redefined 
 - 🦷 **[Alara Dentals](https://alaradental.com/)** - Dental supply Ecommerce
 - 🐣 **[Broilr](https://github.com/alton47/Broilr)** - Simplifying Poultry Farm Management
@@ -26,7 +27,7 @@
 - 🏪 **[Nas.io](https://nas.io/)** - The Nas Daily Marketplace | Launching June
 - 🦿 **[Zurimed](http://zurimed.com/)** - 3D Renovation in progress!!
 - 💰 **[ShuaPay](https://www.shuapay.com)** - A FinTech to challenge the BIG dogss
-- 📊 **[Logistics Dashboard](https://client.wakawakalogistics.com/api/bs/client/index?jboltappid=jb54lpj7ll9holt)** – Real-time metrics, low-stock alerts and revenue tracking
+- 📊 **[Logistics Dashboard](https://client.wakawakalogistics.com/)** – Real-time metrics, low-stock alerts and revenue tracking
 - 🧾 **[THL](https://www.thlaccounting.com/)** - Accounting software & IMS
 - 🐍 **[Naga](https://github.com/alton47/naga)** - Modern reImagined Snake game
 - 🐒 **[Punchie](https://github.com/alton47/punchie)** - An old-school mobile runner game inspired by the Punch Monkey!!
@@ -48,11 +49,11 @@
 
 ## What I'm Doing
 
-- **Developing my Game** - An African version of Assassins creed
+- **Game Development** - An African version of [Assassins creed](https://store.steampowered.com/app/3356940/HIRU_Mansa_Assegai/)
 - **Learning** - Agentic AI & Multi-Agent Orchestration, zkEVM & AggLayer and RBAC
 - **Writing about my workflows** - Sharing my learnings on [Code Masteri](https://codemasteri.substack.com/)
-- **Waiting for GTA vi** - 🙃
-- **[Speaking at conferences](https://africadeeptech.org/conference-2026/)** - On Deep Tech Ecosystems and the future of development
+- **Playing GTA vi ofc** - 🙃
+- **[Speaking at conferences](https://www.udom.ac.tz/en/events/digital-technology-conference-2027)** - On Deep Tech Ecosystems and the future of development
 
 ---
 
