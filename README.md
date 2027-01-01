@@ -22,17 +22,15 @@
 - ䷑ **[Dreamshift](https://github.com/dreamshiftdev/dreamshift)** - Productivity, Reimagined
 - 📽️ **[Fern](https://www.watchfern.com/)** - Video Journalism, Redefined 
 - 🦷 **[Alara Dentals](https://alaradental.com/)** - Dental supply Ecommerce
-- 🐣 **[Broilr](https://github.com/alton47/Broilr)** - Simplifying Poultry Farm Management
+- 🐣 **[Broilr]** - Simplifying Poultry Farm Management
 - 🧪 **[Terminal-Bench 2.0](https://www.tbench.ai/)** - Hardcore AI engineering benchmarks
 - 🏪 **[Nas.io](https://nas.io/)** - The Nas Daily Marketplace | Launching June
 - 🦿 **[Zurimed](http://zurimed.com/)** - 3D Renovation in progress!!
 - 💰 **[ShuaPay](https://www.shuapay.com)** - A FinTech to challenge the BIG dogss
 - 📊 **[Logistics Dashboard](https://client.wakawakalogistics.com/)** – Real-time metrics, low-stock alerts and revenue tracking
 - 🧾 **[THL](https://www.thlaccounting.com/)** - Accounting software & IMS
-- 🐍 **[Naga](https://github.com/alton47/naga)** - Modern reImagined Snake game
 - 🐒 **[Punchie](https://github.com/alton47/punchie)** - An old-school mobile runner game inspired by the Punch Monkey!!
 - 🏪 **[Binzo](https://github.com/alton47/binzo)** – Multi-role Inventory Management System
-- 🤖 **[AI-assisted tooling](https://chat.z.ai/)** – Exploring how AI can automate ops and reporting
 - 📲 **[Aivie](https://github.com/aiviemarketing/aiv-ng-product-configuration)** – Aivie.ch Product configurator 
 
 ---
